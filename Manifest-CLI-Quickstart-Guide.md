@@ -13,7 +13,7 @@ Next, generate an API Key so you can send the SBOM to the Manifest app.
 
 3. Click 'Create New API Token'
 4. Give your token a Label, description, and scope. For scope, select `upload sbom` and click 'Confirm.'
-5. Copy your API token into your secrets manager (e.g. Github Secrets, or keep it handy to pass into the cli
+5. Copy your API token into your secrets manager (e.g. Github Secrets, or keep it handy to pass into the cli)
 
 ## Run the cli
 Generate your first SBOM and send it to Manifest. Simply run the following command, and make sure the `-p` parameter points to a source code repository/folder or a container.
