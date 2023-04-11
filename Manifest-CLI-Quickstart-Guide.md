@@ -1,7 +1,6 @@
-# Welcome to the cli quickstart guide!
-
 ## Install
 First, install the Manifest cli locally. There are many ways to install listed on the README.
+
 `brew install manifest` 
 
 ## Generate an API Key
